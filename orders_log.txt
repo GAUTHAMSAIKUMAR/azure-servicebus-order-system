@@ -1,0 +1,3 @@
+Order ID: ORD2006 | Customer: harish@gmail.com | Total: ₹3998.0
+Order ID: ORD2008 | Customer: japan@gmail.com | Total: ₹4396.0
+Order ID: ORD2007 | Customer: mom@gmail.com | Total: ₹59898.0
